@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitIgnore" />
+  </Folder>
+  <Project Path="M3alem.Domain/M3alem.Domain.csproj" Id="5c27cdf3-9755-47fb-abba-2c5fb41b07ab" />
+  <Project Path="M3alem.Infrastructure/M3alem.Infrastructure.csproj" Id="8be86a79-7ce0-4774-918b-377a22026c03" />
+  <Project Path="M3alem.Service/M3alem.Service.csproj" Id="e8db9182-6c9a-4841-a22f-de8d585ae994" />
+  <Project Path="M3alem/M3alem.csproj" />
+</Solution>
